@@ -23,4 +23,4 @@ O objetivo foi desenvolver um modelo de Machine Learning capaz de classificar o 
 * `modelo.pkl`: O modelo treinado pronto para uso em produção.
 
 ---
-*Desenvolvido por Davi Duarte Cucco como projeto prático de Data Science.*
+*Desenvolvido por Davi Duarte Cucco como projeto prático de Data Science | [LinkedIn](www.linkedin.com/in/davi-duarte-cucco-8b272a238)*
